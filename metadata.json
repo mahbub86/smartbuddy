@@ -1,0 +1,6 @@
+{
+  "name": "Smart Buddy AI",
+  "description": "Voice-controlled AI assistant for an Arduino 128x64 OLED robot display using Bengali and English speech recognition, Qwen AI (OpenRouter cloud or local offline GGUF), and real-time 16x16 pixel art.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
